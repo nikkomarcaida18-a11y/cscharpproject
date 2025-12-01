@@ -1,0 +1,15 @@
+/workspaces/cscharpproject/Myproject/bin/Debug/net8.0/Myproject
+/workspaces/cscharpproject/Myproject/bin/Debug/net8.0/Myproject.deps.json
+/workspaces/cscharpproject/Myproject/bin/Debug/net8.0/Myproject.runtimeconfig.json
+/workspaces/cscharpproject/Myproject/bin/Debug/net8.0/Myproject.dll
+/workspaces/cscharpproject/Myproject/bin/Debug/net8.0/Myproject.pdb
+/workspaces/cscharpproject/Myproject/obj/Debug/net8.0/Myproject.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/cscharpproject/Myproject/obj/Debug/net8.0/Myproject.AssemblyInfoInputs.cache
+/workspaces/cscharpproject/Myproject/obj/Debug/net8.0/Myproject.AssemblyInfo.cs
+/workspaces/cscharpproject/Myproject/obj/Debug/net8.0/Myproject.csproj.CoreCompileInputs.cache
+/workspaces/cscharpproject/Myproject/obj/Debug/net8.0/Myproject.sourcelink.json
+/workspaces/cscharpproject/Myproject/obj/Debug/net8.0/Myproject.dll
+/workspaces/cscharpproject/Myproject/obj/Debug/net8.0/refint/Myproject.dll
+/workspaces/cscharpproject/Myproject/obj/Debug/net8.0/Myproject.pdb
+/workspaces/cscharpproject/Myproject/obj/Debug/net8.0/Myproject.genruntimeconfig.cache
+/workspaces/cscharpproject/Myproject/obj/Debug/net8.0/ref/Myproject.dll
